@@ -152,7 +152,7 @@ button.Activated:Connect(function()
 	button.BackgroundColor3 = Color3.fromRGB(32, 53, 94)
 	for left = WAIT_SECONDS, 1, -1 do
 		if not gui.Parent then return end
-		button.Text = "Loading script... " .. left .. "s"
+		button.Text = "Joined? Loading... " .. left .. "s"
 		task.wait(1)
 	end
 
