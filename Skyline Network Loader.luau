@@ -1,4 +1,4 @@
-local INVITE = "https://discord.gg/ZkPbACFDQF"
+local INVITE = "https://discord.gg/SvKxq9dErY"
 local LOADER = "https://flowauth.net/v1/loaders/SkylineNetwork.lua"
 local LOGO = "rbxthumb://type=Asset&id=88243270032961&w=150&h=150"
 local WAIT_SECONDS = 10
